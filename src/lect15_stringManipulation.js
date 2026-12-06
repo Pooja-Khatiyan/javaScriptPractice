@@ -1,0 +1,35 @@
+let str ='hello';
+console.log(str.length);
+console.log(str.indexOf('l',str.indexOf('l')+1));
+console.log(str.lastIndexOf('l'));
+console.log(str.includes('ell'));
+console.log(str.startsWith('h'));
+console.log(str.endsWith('o'));
+console.log(str.startsWith('hello'));
+
+console.log(str.slice(0,2));
+console.log(str.slice(0));
+console.log(str.slice(-5));
+console.log(str.slice(-3,-1));
+console.log(str.substring(0,2));
+console.log(str.charAt(2));
+
+console.log('A'.charCodeAt());
+console.log('abc'.charCodeAt(2));
+console.log(' '.charCodeAt());
+console.log('$'.charCodeAt());
+console.log(str.toUpperCase());
+console.log(str.toLowerCase());
+console.log('   hey     '.toUpperCase().trim());
+console.log('   hey     '.toUpperCase().trimEnd());
+console.log('   hey     '.toUpperCase().trimStart());
+console.log('hihi'.replace('hi','hello'));
+console.log('hihi'.replaceAll('hi','hello'));
+console.log('09-09-90'.replaceAll('-','/'));
+console.log('hello'.concat(' Java','script',' ','Automation'));
+console.log('7'.padEnd(3,0));
+console.log('8'.padStart(2,0));
+console.log('hi '.repeat(4));
+let lang = 'Java_Python_Js_Ruby';
+let lg = lang.split('_');
+console.log(lg[0]);
